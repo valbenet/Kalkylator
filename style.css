@@ -6,121 +6,179 @@
 
 body{
     width: 100dvw;
-    height: auto;
+    height: 100dvh;
     place-content: center;
     align-items: center;
+    display: flex;
 }
 
 main{
+    display: flex;
     width: 60dvw;
     height: 70dvh;
-    grid-template-areas: 
-    "aa aa bb bb cc cc dd dd ee ee"
-    "aa aa bb bb cc cc dd dd ee ee"
-    "ff ff gg gg hh hh ii ii jj jj"
-    "ff ff gg gg hh hh ii ii jj jj"
-    "kk kk ll ll mm mm nn nn oo oo"
-    "kk kk ll ll mm mm nn nn oo oo"
-    "pp pp qq qq rr rr ss ss tt tt"
-    "pp pp qq qq rr rr ss ss tt tt"
-    "vv vv vv vv vv vv vv vv vv vv"
-    "vv vv vv vv vv vv vv vv vv vv";
     place-content: center;
     align-items: center;
     background: hsl(174 21.7% 18%);
 }
 
+input{
+  font-size: 30px;
+  padding: 20px;
+  height: 10dvh;
+  width: 20dvw;
+  display: flex;
+  place-content: center;
+  align-items: center;
+  font-family: 'Courier New', Courier, monospace, sans-serif;
+
+}
+
 button{
-    width: 60px;
+    width: 100px;
     height: 60px;
+    place-content: center;
+    align-items: center;
+    font-size: 25px;
+    padding: 12px;
+    font-family: 'Courier New', Courier, monospace, sans-serif;
+
+}
+
+div{
+    place-content: center;
+    align-items: center;
+}
+
+div calc{
+    place-content: center;
+    align-items: center;
 }
 
 .problem{
     width: 60px;
     height: 40px;
+    display: flex;
 }
 
 .number1{
-    grid-area: ll;
+    display: flex;
 }
 
 .number2{
-    grid-area: mm;
+    display: flex;
 }
 
 .number3{
-    grid-area: nn;
+    display: flex;
 }
 
 .number4{
-    grid-area: gg;
+    display: flex;
 }
 
 .number5{
-    grid-area: hh;
+    display: flex;
+
 }
 
 .number6{
-    grid-area: ii;
+    display: flex;
+
 }
 
 .number7{
-    grid-area: bb;
+    display: flex;
+
 }
 
 .number8{
-    grid-area: cc;
+    display: flex;
+
 }
 
 .number9{
-    grid-area: dd;
+    display: flex;
+
 }
 
 .number0{
-    grid-area: rr;
+    display: flex;
+
 }
 
 .plus{
-    grid-area: tt;
+    display: flex;
+
 }
 
 .minus{
-    grid-area: oo;
+    display: flex;
+
 }
 
 .times{
-    grid-area: jj;
+    display: flex;
+
 }
 
 .divide{
-    grid-area: ee;
+    display: flex;
+
 }
 
 .equal{
-    grid-area: vv;
+    display: flex;
+    width: 300px;
+    flex-grow: 1;
 }
 
 .comma{
-    grid-area: qq;
+    display: flex;
+
 }
 
 .swapMinus{
-    grid-area: ss;
+    display: flex;
+
 }
 
 .pi{
-    grid-area: kk;
+    display: flex;
+
 }
 
 .parenthesis{
-    grid-area: ff;
+    display: flex;
+
 }
 
 .raisedTo{
-    grid-area: aa;
+    display: flex;
+
 }
 
 .root{
-    grid-area: pp;
+    display: flex;
+
 }
 
+.remove{
+    display: flex;
+
+}
+
+.tan{
+    display: flex;
+}
+
+.sin{
+    display: flex;
+}
+
+.cos{
+    display: flex;
+}
+
+.E{
+    display: flex;
+}
