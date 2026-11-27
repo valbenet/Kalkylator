@@ -12,16 +12,15 @@
         <div>
             <div id="taskScreen">
                 <p id="output"></p>
-                <div>
-                    <input id="problem" type="text" placeholder="">
-                </div>
-                <div id="history">
-                    <output id="solved"></output>
-                </div>
+            <div class="inputContainer">
+                <input id="problem" type="text" placeholder="">
+                <button id="clear" type="button">🗑️</button>
             </div>
-            
-            <div class="history">
+            </div>
+
+            <div class="history" id="history">
                 <p>Historik</p>
+                <output id="solved"></output>
             </div>
 
             <div id="calc">
@@ -67,7 +66,7 @@
                 </div>
                 
                 <div id="fifthRow">
-                    <button id="equal">Enter</button>
+                    <button id="equal" class="equal">Enter</button>
                 </div>
             </div>
         </div>

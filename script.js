@@ -179,16 +179,16 @@ function calculate() {
 
         let result = evaluate(expression);
 
-        output.textContent = expression + " =";
+        output.textContent = "";
 
         problem.value = String(result).replace(".", ",");
 
-        solved.append(
-            document.createTextNode(
-                expression + " = " + problem.value
-            ),
-            document.createElement("br")
-        );
+        let historyItem = document.createElement("p");
+
+        historyItem.textContent = expression + " = " + problem.value;
+
+        solved.appendChild(historyItem);
+        solved.scrollTop = solved.scrollHeight;
 
     } catch (error) {
         problem.value = "Error";
@@ -246,6 +246,10 @@ function onClick(event) {
             }
 
             return;
+
+            case "clear":
+                problem.value = "";
+                return;
 
         default:
             problem.value += button.textContent;

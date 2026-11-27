@@ -15,22 +15,24 @@ body{
 
 main{
     display: flex;
-    width: 60dvw;
-    height: 70dvh;
+    width: 21dvw;
+    height: 68dvh;
     place-content: center;
     align-items: center;
     background: hsl(174 21.7% 18%);
+    border-radius: 20px;
 }
 
 input{
-  font-size: 30px;
-  padding: 20px;
-  height: 10dvh;
-  width: 20dvw;
-  display: flex;
-  place-content: center;
-  align-items: center;
-  font-family: 'Courier New', Courier, monospace, sans-serif;
+    font-size: 30px;
+    padding: 20px;
+    height: 10dvh;
+    width: 20dvw;
+    display: flex;
+    place-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace, sans-serif;
+    border-radius: 20px;
 
 }
 
@@ -42,7 +44,7 @@ button{
     font-size: 25px;
     padding: 12px;
     font-family: 'Courier New', Courier, monospace, sans-serif;
-    border-radius: 20px;
+    border-radius: 10px;
 }
 
 div{
@@ -55,12 +57,27 @@ div .calc{
     align-items: center;
 }
 
-.history{
-    display: flex;
-    width: 20dvw;
-    height: 10dvh;
-    background: whitesmoke;
-    font-size: 25px;
+.history {
+    height: 200px;
+    padding: 10px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-color: whitesmoke;
+    border-radius: 10px;
+}
+
+#solved {
+    display: block;
+    height: 140px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#solved p {
+    margin: 3px 0;
+    padding: 5px;
+    font-size: 14px;
+    border-bottom: 1px solid gray;
 }
 
 .problem{
@@ -69,125 +86,38 @@ div .calc{
     display: flex;
 }
 
-.number1{
-    display: flex;
+.inputContainer {
+    position: relative;
 }
 
-.number2{
-    display: flex;
+#problem {
+    padding-right: 35px;
+    box-sizing: border-box;
 }
 
-.number3{
-    display: flex;
+#clear {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+
+    width: 25px;
+    height: 25px;
+    padding: 0;
+
+    font-size: 18px;
+    background-color: transparent;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
-.number4{
-    display: flex;
-}
-
-.number5{
-    display: flex;
-
-}
-
-.number6{
-    display: flex;
-
-}
-
-.number7{
-    display: flex;
-
-}
-
-.number8{
-    display: flex;
-
-}
-
-.number9{
-    display: flex;
-
-}
-
-.number0{
-    display: flex;
-
-}
-
-.plus{
-    display: flex;
-
-}
-
-.minus{
-    display: flex;
-
-}
-
-.times{
-    display: flex;
-
-}
-
-.divide{
-    display: flex;
-
+#clear:hover {
+    background-color: #ff4444;
+    color: white;
 }
 
 .equal{
     display: flex;
-    width: 300px;
+    width: 21dvw;
     flex-grow: 1;
-}
-
-.comma{
-    display: flex;
-
-}
-
-.swapMinus{
-    display: flex;
-
-}
-
-.pi{
-    display: flex;
-
-}
-
-.parenthesis{
-    display: flex;
-
-}
-
-.raisedTo{
-    display: flex;
-
-}
-
-.root{
-    display: flex;
-
-}
-
-.remove{
-    display: flex;
-
-}
-
-.tan{
-    display: flex;
-}
-
-.sin{
-    display: flex;
-}
-
-.cos{
-    display: flex;
-}
-
-.E{
-    display: flex;
 }
