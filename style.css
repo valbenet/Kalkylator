@@ -10,6 +10,7 @@ body{
     place-content: center;
     align-items: center;
     display: flex;
+    background: linear-gradient(to top, #0f172a, #160f2a);
 }
 
 main{
@@ -34,14 +35,14 @@ input{
 }
 
 button{
-    width: 100px;
+    width: 3.95dvw;
     height: 60px;
     place-content: center;
     align-items: center;
     font-size: 25px;
     padding: 12px;
     font-family: 'Courier New', Courier, monospace, sans-serif;
-
+    border-radius: 20px;
 }
 
 div{
@@ -49,9 +50,17 @@ div{
     align-items: center;
 }
 
-div calc{
+div .calc{
     place-content: center;
     align-items: center;
+}
+
+.history{
+    display: flex;
+    width: 20dvw;
+    height: 10dvh;
+    background: whitesmoke;
+    font-size: 25px;
 }
 
 .problem{
