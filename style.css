@@ -10,34 +10,34 @@ body{
     place-content: center;
     align-items: center;
     display: flex;
-    background: linear-gradient(to top, #0f172a, #160f2a);
+    background: linear-gradient(to top, #202a44, #160f2a);
 }
 
 main{
     display: flex;
-    width: 21dvw;
+    width: 22dvw;
     height: 68dvh;
     place-content: center;
     align-items: center;
-    background: hsl(174 21.7% 18%);
-    border-radius: 20px;
+    background: hsl(0, 0%, 45%);
+    border-radius: 10px;
 }
 
 input{
     font-size: 30px;
     padding: 20px;
     height: 10dvh;
-    width: 20dvw;
+    width: 22dvw;
     display: flex;
     place-content: center;
     align-items: center;
     font-family: 'Courier New', Courier, monospace, sans-serif;
-    border-radius: 20px;
+    border-radius: 10px;
 
 }
 
 button{
-    width: 3.95dvw;
+    width: 4.24dvw;
     height: 60px;
     place-content: center;
     align-items: center;
@@ -59,7 +59,7 @@ div .calc{
 
 .history {
     height: 200px;
-    padding: 10px;
+    padding: 20px;
     box-sizing: border-box;
     overflow: hidden;
     background-color: whitesmoke;
@@ -118,6 +118,6 @@ div .calc{
 
 .equal{
     display: flex;
-    width: 21dvw;
+    width: 22dvw;
     flex-grow: 1;
 }

@@ -490,4 +490,43 @@ document.addEventListener('keydown', (event) => {
 
 );
 
+document.addEventListener('keydown', (event) => {
+    if (event.key === 't') {
+        event.preventDefault();
+
+        const knapp = document.getElementById('tan');
+        if (knapp) {
+            knapp.click();
+        }
+    }
+}
+
+);
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 's') {
+        event.preventDefault();
+
+        const knapp = document.getElementById('sin');
+        if (knapp) {
+            knapp.click();
+        }
+    }
+}
+
+);
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'c') {
+        event.preventDefault();
+
+        const knapp = document.getElementById('cos');
+        if (knapp) {
+            knapp.click();
+        }
+    }
+}
+
+);
+
 window.onload = init;
